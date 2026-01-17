@@ -5,19 +5,19 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
-public class HelloApplication extends Application {
+public class laapp extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
 
         FXMLLoader loader = new FXMLLoader(
-                HelloApplication.class.getResource("hello-view.fxml")
+                laapp.class.getResource("paginabdprincipal.fxml")
         );
 
         Scene scene = new Scene(loader.load());
 
         scene.getStylesheets().add(
-                HelloApplication.class.getResource(
+                laapp.class.getResource(
                         "/com/example/interfazproyecto1/styles.css"
                 ).toExternalForm()
         );

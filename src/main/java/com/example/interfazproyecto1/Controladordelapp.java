@@ -11,7 +11,7 @@ import com.example.interfazproyecto1.supabase.SupabaseClient;
 import java.util.List;
 import java.util.Optional;
 
-public class HelloController {
+public class Controladordelapp {
 
     @FXML private TableView<Libro> tablaLibros;
     @FXML private TableColumn<Libro, String> colTitulo;
